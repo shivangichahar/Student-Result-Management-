@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": "60c5",
+      "name": "Shivangi chahar",
+      "section": "cb",
+      "marks": 79,
+      "grade": "a"
+    },
+    {
+      "id": "1d54",
+      "name": "riya ",
+      "section": "cb",
+      "marks": 70,
+      "grade": "a"
+    },
+    {
+      "id": "4a63",
+      "name": "rahul",
+      "section": "ca",
+      "marks": 83,
+      "grade": "o"
+    },
+    {
+      "id": "acfe",
+      "name": "shikha",
+      "section": "cc",
+      "marks": 45,
+      "grade": "c"
+    },
+    {
+      "id": "a4c2",
+      "name": "priya",
+      "section": "cd",
+      "marks": 55,
+      "grade": "c"
+    }
+  ]
+}
